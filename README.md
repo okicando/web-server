@@ -4,15 +4,15 @@
 
 ## 访问地址
 
-- 公网IP: `8.129.228.50`
+- 公网IP: `&lt;服务器IP&gt;`
 - 端口: `80`
-- 主页: http://8.129.228.50:80/
-- 上传目录: http://8.129.228.50:80/uploads/
+- 主页: http://&lt;服务器IP&gt;:80/
+- 上传目录: http://&lt;服务器IP&gt;:80/uploads/
 
 ## 使用方法
 
 ### 1. 网页上传
-1. 访问 http://8.129.228.50:80/
+1. 访问 http://&lt;服务器IP&gt;:80/
 2. 选择要上传的文件（支持HTML、CSS、JS、图片等）
 3. 点击"上传"按钮
 4. 上传成功后，页面会显示文件的访问链接
@@ -22,12 +22,12 @@
 如果你有SSH访问权限，可以使用SCP命令上传文件：
 
 ```bash
-scp your-file.html root@8.129.228.50:/root/web-server/uploads/
+scp your-file.html root@&lt;服务器IP&gt;:/root/web-server/uploads/
 ```
 
 上传后，文件将自动出现在文件列表中，访问地址为：
 ```
-http://8.129.228.50:80/uploads/your-file.html
+http://&lt;服务器IP&gt;:80/uploads/your-file.html
 ```
 
 ### 3. 通过SFTP上传
